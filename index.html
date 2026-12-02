@@ -9,19 +9,11 @@
 		background-color:White;
 		color: black;
 	}
-	p.ex1 {
-	    font-size: 1.2rem;          <!-- root element size -->
-		border: 1px solid red;
-		padding-bottom: 25px;
-	}
 	.custom1 {
-		font-size: 18px;      
-        padding-top: 54px;		
-		padding-bottom: 54px;
+		font-size: 18px;          
     }
 	.custom2 {
-		font-size: 18px;
-		padding-bottom: 24px;
+		font-size: 12px;
 	}
 	
 </style>
@@ -31,44 +23,42 @@
 	
 	<div class='custom1'>
 	
-	<img src="john_pic_small.jpg" width="150" style="float:right">
-	<p><h1>John Toth</h1>
-	London, UK<br>
-    johnztoth@gmail.com<br>
-    +44 7470158275<br>
-    </div>
+	<br>
+	<p><h1>John Toth</h1></p>
+	<br>
 	
+	<p><a href="bio.html" style="color: darkblue; text-decoration: none;">JToth Bio</a></p>
 	
-	
-    <div class='custom2'>
-	<p><h3>Key Experience and Skills</h3></p>
-    <p>16 years as exploration geophysicist in oil industry. 11 years with Shell International E&P.
-    <p>PhD in geophysics from Liverpool University. Postdoc at California Institute of Technology.
-	<p>Proficiency in Python/Pytorch and C programming languages.<br> 
-	<p>Proficiency in building convolutional neural networks and using Google AlphaEarth geospatial foundation model.
-	<p>Proficiency using Google Earth Engine to extract very large global remote sensing datasets.
-	<p>Experience with R.
-    </div>
-	
+	<hr>
+	<p><b>Masters by Research</b></p>
+
+	<p align="justify">John is a postgraduate research student at the University of Leeds, UK, in the Faculty of Environment.
+	His research project is to use AI and Remote Sensing data for landcover classification in dryland
+	environments. He has built a convolutional neural network (CNN) to classify multispectral satellite imagery
+	from the Sentinel-2 program at 10 m resolution. 
+	The CNN is based upon a light convolution network proposed by Song et al. (2019).
+	The CNN was trained on over 200,000 labelled landcover samples from the GLANCE dataset (Stanimirova et al. 2023) from 
+	global dryland biomes (Olson et al. 2001).
+	The overall accuracy on the test dataset is 76%.
+	A second, fully connected, neural network was built as a classifier for the AlphaEarth geospatial foundation model from Google DeepMind
+	(Brown et al. 2025).
+	The accuracy and F1 score of this model are both over 90%, even with the high class imbalances within the dataset.
+	The principal software libraries used were Python, Pytorch, Geemap, and Geopandas, in a Jupyter Notebook environment.</p>
+	</div>
 	
 	<div class='custom2'>
-	<p><h3>Timeline</h3></p>
-	<p>Aug 2024 to Sep 2026. Masters by Research. Quantifying Global Landcover Change in Drylands using Remote Sensing Data 
-	and Neural Networks. University of Leeds, UK. <p><a href="abstract.pdf" style="color: darkblue; text-decoration: none;">Abstract.</a></p>
-    <p>Sep 2020 to Nov 2023. MSc. Geographical Information Science, University of Leeds, UK. Final dissertation: Remote sensing.
-    <p>Oct 2010 to Oct 2015. CEPSA E&P, Madrid. Senior Geophysicist. Based in Madrid, Spain. Exploration Team Leader for North and West 
-	Africa. Worked in the New Business team evaluating oil exploration opportunities. 
-    <p>Jan 2005 - Oct 2008. Shell International E&P, Cairo. Senior Geophysicist. Based in Cairo, Egypt. Worked as a Senior Exploration 
-	Geoscientist and technical lead for the Western Desert exploration team. 
-    <p>Nov 1997 - Dec 2004. Shell International E&P, Den Haag. Exploration Geophysicist. Based in Den Haag, Netherlands. Worked as a 
-	Sedimentary Basin Modeller within the Petroleum Systems team, and then moved to work as a geophysicist in 
-	the Caspian Regional Exploration team.
-    <p>Feb 1996 to Oct 1997. Postdoctoral Fellow, California Institute of Technology, Pasadena, USA. Project: 
-	Dynamics of subduction initiation and sedimentary basin subsidence on the overriding plate.
-    <p>Sep 1991 - Dec 1995. PhD, Geophysics, University of Liverpool, UK. Geodynamics of the Central Andes and the 
-	Subandean foreland fold and thrust belt.
-    <p>Sep 1986 - Jun 1989. BSc, Geophysics (first class), University of Liverpool, UK. 
-	</div>
+	<p>Brown, C.F., Kazmierski, M.R., Pasquarella, V.J., Rucklidge, W.J., Samsikova, M., Zhang, C., Shelhamer, E., Lahera, E., Wiles, O., Ilyushchenko, S.
+	and Gorelick, N., 2025. Alphaearth foundations: An embedding field model for accurate and efficient global mapping from sparse label data.
+	arXiv preprint arXiv:2507.22291.</p>
+	<p>Olson, D.M., Dinerstein, E., Wikramanayake, E.D., Burgess, N.D., Powell, G.V., Underwood, E.C., D’amico, J.A., Itoua, I., Strand, H.E. and 
+	Morrison, J.C. 2001. Terrestrial Ecoregions of the World: A New Map of Life on Earth: A new global map of terrestrial 
+	ecoregions provides an innovative tool for conserving biodiversity. BioScience. 51(11), pp.933–938.</p>
+	<p>Song, H., Kim, Yonghyun and Kim, Yongil 2019. A patch-based light convolutional neural network for land-cover mapping using Landsat-8 images. 
+	Remote Sensing. 11(2), p.114.</p>
+	<p>Stanimirova, R., Tarrio, K., Turlej, K., McAvoy, K., Stonebrook, S., Hu, K.-T., Arévalo, P., Bullock, E.L., Zhang, Y. and 
+	Woodcock, C.E. 2023. A global
+	land cover training dataset from 1984 to 2020. Scientific Data. 10(1), p.879.</p>
+	</div> 
 	
 </body>
 </html>
