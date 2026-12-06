@@ -36,18 +36,45 @@
 	<div class='custom2'>
 	<p><h3>Masters by Research</h3></p>
 
-	<p align="justify">John is a postgraduate research student at the University of Leeds, UK, in the Faculty of Environment.
-	His research project is to use AI and Remote Sensing data for landcover classification in dryland
-	environments. He has built a convolutional neural network (CNN) to classify multispectral satellite imagery
+	<p align="justify">John has just completed a Masters by Research at the University of Leeds, UK, in the Faculty of Environment.
+	His research project used AI and Remote Sensing data for landcover classification in global dryland
+	environments. He built a convolutional neural network (CNN) to classify multispectral satellite imagery
 	from the Sentinel-2 program at 10 m resolution. 
 	The CNN is based upon a light convolution network proposed by Song et al. (2019).
 	The CNN was trained on over 200,000 labelled landcover samples from the GLANCE dataset (Stanimirova et al. 2023) covering 
-	70 million square kilometres of global dryland biomes (Olson et al. 2001).
-	The overall model accuracy on the test dataset is 76%.
-	A second fully-connected neural network was built as a classifier for the AlphaEarth geospatial foundation model from Google DeepMind
-	(Brown et al. 2025).
+	70 million square kilometres of global dryland biomes (Olson et al. 2001). 
+	For each of the 200,000 labelled samples a small patch of Sentinel-2 surface reflectance data 
+	was extracted (10 optical channels with 5 x 5 pixels) using Google Earth Engine.
+	The overall CNN accuracy on the test dataset is 76%.
+	A second, fully-connected, neural network was built as a classifier for AlphaEarth embeddings. AlphaEarth is geospatial 
+	foundation model from Google DeepMind first released in 2025 (Brown et al. 2025).
 	The accuracy and F1 score of this classifier are both over 90%.
 	The principal software libraries used were Python, Pytorch, Geemap, and Geopandas, in a Jupyter Notebook environment.</p>
+	
+    <img src="Figure_1_2.jpg" alt="Figure 1.2" style="width:800px">
+    <p>Fig.1 - Global dryland biomes analysed in this study.
+	</div>
+    
+	<div class='custom2'>
+	<p>
+	<img src="Figure_7_2.png" alt="Figure 1.2" style="width:800px">
+    <p>Fig.2 - Sentinel-2 true colour image (left) and landcover classification from AlphaEarth classifier (right). 
+	Example from Tambal, Tamil Nadu, India. Tropical and Subtropical Dry Broadleaf Forest. 10 x 10 km plots.
+	</div>
+	
+	<div class='custom2'>
+	<p>
+	<img src="Figure_9_4.png" alt="Figure 1.2" style="width:400px">
+    <p>Fig.3 - Tropical Grasslands, Savannas and Shrub change matrix. Change in each landcover class between 2018 and 2025. 
+	Horizontal rows represent 2018 landcover class. Vertical columns represent 2025 landcover class. Diagonals show no-change in landcover. 
+	The outer row and column shows the total number of samples per class for each year. 
+	</div>
+	
+	<div class='custom2'>
+	<p>
+	<img src="Figure_10_3.jpg" alt="Figure 1.2" style="width:600px">
+    <p>Fig.4 - Southern Africa. Predicted landcover in 2025 from AlphaEarth classifier trained on all dryland 
+	biome samples. Map produced from 29,020 random samples. 
 	</div>
 	
 	<div class='custom3'>
