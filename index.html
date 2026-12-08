@@ -37,16 +37,20 @@
 	<p><h3>Masters by Research</h3></p>
 
 	<p align="justify">In 2026 John completed a Masters by Research at the University of Leeds, in the Faculty of Environment.
-	His research project used AI and Remote Sensing data for landcover classification in global dryland
-	environments. He built a convolutional neural network (CNN) to classify multispectral satellite imagery
+	His research project used AI and Remote Sensing data to quantify landcover change in global dryland environments.</p> 
+	<p align="justify">Drylands cover approximately 40% of the world’s land surface. They are home to more than a third of 
+	the world’s population (3 billion people), mainly in Africa, the Middle East and Central Asia.
+	Despite their global importance, drylands have generally been under-studied due to their low economic value and perceived
+	low ecological value in comparison to ecosystems such as tropical forests.</p>
+	<p align="justify">John built a convolutional neural network (CNN) to classify multispectral satellite imagery
 	from the Sentinel-2 program at 10 m resolution. 
 	The CNN is based upon a light convolution network proposed by Song et al. (2019).
 	The CNN was trained on over 200,000 labelled landcover samples from the GLANCE dataset (Stanimirova et al. 2023) covering 
 	70 million square kilometres of global dryland biomes (Olson et al. 2001). 
 	For each of the 200,000 labelled samples a small patch of Sentinel-2 surface reflectance data 
 	was extracted (10 optical channels with 5 x 5 pixels) using Google Earth Engine.
-	The overall CNN accuracy on the test dataset is 76%.
-	A second, fully-connected, neural network was built as a classifier for AlphaEarth embeddings. AlphaEarth is geospatial 
+	The overall CNN accuracy on the test dataset is 76%.</p>
+	<p align="justify">A second, fully-connected, neural network was built as a classifier for AlphaEarth embeddings. AlphaEarth is geospatial 
 	foundation model from Google DeepMind first released in 2025 (Brown et al. 2025).
 	The accuracy and F1 score of this classifier are both over 90%.
 	The principal software libraries used were Python, Pytorch, Geemap, and Geopandas, in a Jupyter Notebook environment.</p>
